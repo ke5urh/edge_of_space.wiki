@@ -5,4 +5,4 @@ While I taught at two different schools, Tulsa Tech and USAFA, my students built
 Tulsa Tech - OK State Launch, Feb 2008
 ![KE5URH and students watching post-launch](edge_of_space/TulsaTech-OKState_ASTRO8_1a.png)
 
-
+![text](edge_of_space/TulsaTech-OKState_ASTRO8_1a.png)
