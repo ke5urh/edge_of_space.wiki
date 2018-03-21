@@ -6,4 +6,4 @@ Tulsa Tech - OK State Launch, Feb 2008
 
 ![KE5URH and students watching post-launch](edge_of_space/TulsaTech-OKState_ASTRO8_1a.png)
 
-[[(edge_of_space/TulsaTech-OKState_ASTRO8_1a.png)]]
+[[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_1a.png]]
