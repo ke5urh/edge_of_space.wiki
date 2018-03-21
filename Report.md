@@ -1,0 +1,1 @@
+Here is a link to an after-action report that I wrote concerning our satellite launch in Feb 2008.  Please note that there are some authors on the internet claiming to have camera circuits that work in satellites.  However, my students and I found that their circuits could not endure the harsh temperatures.
