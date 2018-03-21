@@ -4,6 +4,15 @@ While I taught at two different schools, Tulsa Tech and USAFA, my students built
 ***
 Tulsa Tech - OK State Launch, Feb 2008
 
-![KE5URH and students watching post-launch](edge_of_space/TulsaTech-OKState_ASTRO8_1a.png)
+KE5URH and students watching post-launch
+[[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_1a.png]]
 
-![KE5URH and students watching post-launch][[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_1a.png]]
+Earth Photo #1: 100,000 feet
+[[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_1b.png]]
+
+Earth Photo #2: 100,000 feet
+[[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_2b.png]]
+
+Earth Photo #3: 100,000 feet
+[[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_3b.png]]
+
