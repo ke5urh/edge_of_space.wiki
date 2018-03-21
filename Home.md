@@ -17,4 +17,4 @@ Earth Photo #2: 100,000 feet
 ### OK State Launch, 2009
 
 Earth Photo: 100,000 feet
-[[https://github.com/ke5urh/edge_of_space/blob/master/OKState_ASTRO9.png]]
+[[https://github.com/ke5urh/edge_of_space/blob/master/OKState_ASTRO9_BestPic.jpg]]
