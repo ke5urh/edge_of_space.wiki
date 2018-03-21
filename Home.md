@@ -1,6 +1,6 @@
-Welcome to the edge_of_space wiki!
+### Welcome to the edge_of_space wiki!
 
-While I taught at two different schools, Tulsa Tech and USAFA, my students built and launched balloon satellites that gathered data and took photos on the earth at 100,000 feet.
+While I taught at two different schools, Tulsa Tech and USAFA, my students built and launched balloon satellites that gathered data and took photos on the earth at 100,000 feet.  The students built their own electronic circuits that controlled cameras, data collectors, and tracking devices.  Not only were the projects a lot of fun, these project-based, collaborative activities were great motivators for future engineers.
 ***
 
 
