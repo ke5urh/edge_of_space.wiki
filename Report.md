@@ -2,7 +2,7 @@ Below you can read an after-action report that I wrote concerning our satellite 
 
 ***
 
-## After-action report; author: KE5URH
+### After-action report; author: KE5URH
 
 [[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech_BalloonSat_ver2Aug08-page-01.jpg]]
 [[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech_BalloonSat_ver2Aug08-page-02.jpg]]
