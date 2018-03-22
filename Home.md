@@ -6,7 +6,7 @@ Below are a couple select photos.  Remember that we used fairly cheap $30 camera
 ***
 ### Tulsa Tech - OK State Launch
 
-KE5URH and students watching post-launch
+KE5URH, KE5CAB, and students watching post-launch
 [[https://github.com/ke5urh/edge_of_space/blob/master/TulsaTech-OKState_ASTRO8_1a.png]]
 
 Earth Photo #1: 100,000 feet
